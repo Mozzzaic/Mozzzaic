@@ -34,7 +34,7 @@ My shared cache cut poster recognition from **3.64 seconds to 0.60 seconds** on 
 
 * **Jev** · A Python MCP server that gives Codex and Claude Code access to the same project history. I use it to retrieve decisions, find relevant files and check diffs against project rules. I also built an email workflow that flags potential freelance enquiries.
 * **[Brave Isolé](https://github.com/Mozzzaic/brave-isole)** · I built a Rust MCP bridge so Claude and Codex can work in separate background tabs without interrupting my browsing.
-* **Captures récentes** · My Swift menu bar app for macOS attaches screenshots from the last 60 seconds to the active chat with one shortcut.
+* **Climlet** · My Swift menu bar app for macOS attaches screenshots from the last 60 seconds to the active chat with one shortcut.
 * **[Terminal Impact](https://marketplace.visualstudio.com/items?itemName=DavidPinheiro.terminal-impact)** · A VS Code extension I built in TypeScript to mark files affected by terminal commands in the Explorer.
 * **[Talez](https://davidpinheiro.dev/projects/talez/)** · Two teammates and I combined Rails, OpenAI and Stable Diffusion to generate illustrated stories. Best Project at Le Wagon Berlin.
 
