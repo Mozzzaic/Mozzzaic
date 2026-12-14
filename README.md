@@ -1,92 +1,47 @@
 # David Pinheiro
 
-**Full-Stack Developer | +10 Years Business Background | Berlin**
+**Full-stack developer and creative coder in Berlin. Founder of [OFFSET](https://offset-berlin.com/).**
 
-I build web applications that solve real problems. After a decade in sales, I understand what users need and how to communicate with stakeholders.
+I design and build festival websites, publishing tools and software for music discovery. I also build tools for the AI agents I work with.
 
-**Tech Stack**: JavaScript, TypeScript, React, Node.js, NestJs PostgreSQL, HTML/CSS, Git
+[Portfolio](https://davidpinheiro.dev) · [LinkedIn](https://www.linkedin.com/in/david-pinheiro-berlin/) · [Photography](https://davidpinheiro.dev/portfolio) · [CV](https://davidpinheiro.dev/cv.html)
 
----
+## Two festival websites, from shaders to publishing
 
-## Featured Projects
+### [Marsatac 2027](https://www.marsatac.com/) · Marseille, France · 40,000 festivalgoers in 2026
 
-### Client Work
+[Explore the lineup](https://www.marsatac.com/programmation?lang=en) and pick an artist. The portrait is a Canvas animation. I sample luminance from the photo to size the halftone dots and mask the face so the artist stays recognisable. A frame-rate monitor reduces motion on slower devices.
 
-#### Phase: Radar
-Music analysis platform for DJs. Aggregates data from Spotify, YouTube, and Bandcamp to help discover hidden tracks.
+Behind that page, I built a bilingual CMS in Next.js. Drafts and published content are stored separately in Vercel Blob. Conditional writes using ETags catch conflicting edits, and publishing invalidates the relevant cache. A server-side Shotgun integration groups ticket offers by day and pass type.
 
-- **Why I built it**: Solving my own frustration identifying unknown tracks in clubs
-- **Tech**: Node.js, React, Vite, PostgreSQL
-- **Scale**: 200+ commits, used by DJs in Berlin's electronic music scene
-- [View Project](https://github.com/Mozzzaic/phase-radar)
+### [Château Perché 2027](https://chateauperchefestival.com/) · France · 7,000 festivalgoers in 2025
 
-#### Château Perché 2027
-Official website for a French music festival, built under real performance and deadline constraints.
+I wrote a GLSL fragment shader that draws marble, a chimera and the festival title in a single pass. All three share the same distortion field, so the lettering and artwork move together under the pointer. The page falls back to a static image if it loses the WebGL context.
 
-- **Status**: In progress, not yet deployed
-- **Tech**: Next.js, React, Tailwind CSS, Vercel
-- [View Project](https://davidpinheiro.dev/#projects)
+I also built the bilingual CMS. The server checks which fields editors can change across nine sections, detects stale revisions and versions edits through the GitHub API. Sharp validates, resizes and converts image uploads to WebP.
 
-#### Terminal Impact
-VS Code extension for developers.
+Both festival homepages scored **100/100 for SEO in Lighthouse** on mobile.
 
-- **Status**: Published on VS Code Marketplace
-- **Tech**: TypeScript, VS Code Extension API
-- **Impact**: Shipped and available for real users
-- [View on Marketplace](https://github.com/Mozzzaic/vscode-terminal-impact-highlighter-v1)
+## [Phase Radar](https://www.phase-radar.app/)
 
-#### Hinterhof Coffee
-Website for a Berlin coffee shop.
+I built Phase Radar to turn a festival poster into a listening list. I designed the PostgreSQL schema, built the React interface and connected the Node.js backend to Spotify, YouTube and Discogs.
 
-- **Status**: Delivered, client launch pending
-- **Tech**: Next.js, React, TypeScript, Tailwind CSS, Vercel
-- [View Project](https://davidpinheiro.dev/#projects)
+My shared cache cut poster recognition from **3.64 seconds to 0.60 seconds** on a repeat scan in production. The first scan made eight YouTube searches for the lineup. The second made none. In a separate test with two accounts, the second listener also reused the first listener’s results.
 
-### Experiments & Learning
+[Read the case study](https://davidpinheiro.dev/projects/phase-radar/). An iPhone release is planned for the App Store.
 
-#### Talez
-AI-powered storytelling platform for children.
+## Tools I build for myself and others
 
-- **Achievement**: Best Project Award @ Le Wagon Berlin 
-- **Tech**: Ruby on Rails, OpenAI API, Stable Diffusion
-- [View Project](https://github.com/victorav3lla-beep/Talez)
+* **Jev** · A Python MCP server that gives Codex and Claude Code access to the same project history. I use it to retrieve decisions, find relevant files and check diffs against project rules. I also built an email workflow that flags potential freelance enquiries.
+* **[Brave Isolé](https://github.com/Mozzzaic/brave-isole)** · I built a Rust MCP bridge so Claude and Codex can work in separate background tabs without interrupting my browsing.
+* **Captures récentes** · My Swift menu bar app for macOS attaches screenshots from the last 60 seconds to the active chat with one shortcut.
+* **[Terminal Impact](https://marketplace.visualstudio.com/items?itemName=DavidPinheiro.terminal-impact)** · A VS Code extension I built in TypeScript to mark files affected by terminal commands in the Explorer.
+* **[Talez](https://davidpinheiro.dev/projects/talez/)** · Two teammates and I combined Rails, OpenAI and Stable Diffusion to generate illustrated stories. Best Project at Le Wagon Berlin.
 
-#### Muzik
-Music discovery and playlist sharing platform.
+## Outside the editor
 
-- **Tech**: Ruby on Rails, Spotify API
-- **Focus**: Social features and music curation
-- [View Project](https://github.com/victorav3lla-beep/Muzik)
+I spent over a decade in sales before moving into software. I still like being in the room when a client explains how the job gets done. That’s usually where I find the most useful feature to build.
 
----
+I photograph people and places, make electronic music with Ableton and Elektron hardware, and spend a good part of festival season looking up names on posters. That last habit became Phase Radar.
 
-## Background
-
-After 10 years in sales, including ranking Top 3 out of 500+ salespeople at PAPREC GROUP, I transitioned to software development through Le Wagon Berlin (2023).
-
-**What I bring to the table:**
-- Business thinking applied to technical decisions
-- Clear communication with non-technical stakeholders
-- Understanding of ROI, customer needs, and project delivery
-- Client relationship management from enterprise-level accounts
-
----
-
-## Beyond Code
-
-**Music Production**: 7 years with Ableton, Elektron hardware enthusiast, modular synthesis fan. Regular at Atonal Berlin, Rewire, and Unsound - drawn to authentic, experimental sounds.
-
-**Photography**: Serious practice focused on composition, light, and visual storytelling. This eye for detail translates directly into interface design.
-
-**Travel**: Extended time across Japan, Indonesia, Taiwan, Morocco - developed cross-cultural perspective that informs product thinking.
-
----
-
-## Get in Touch
-
-📍 Based in Berlin | Open to freelance & full-time opportunities
-🌐 Portfolio: [davidpinheiro.dev](https://davidpinheiro.dev)
-💼 LinkedIn: [david-pinheiro-berlin](https://linkedin.com/in/david-pinheiro-berlin)
-📧 david.pinheiro.d@gmail.com
-
-**Languages**: French (native), English (professional), Portuguese (advanced), German (basic)
+I work in French, English and Portuguese and speak basic German. [Get in touch](mailto:david.pinheiro.d@gmail.com).
